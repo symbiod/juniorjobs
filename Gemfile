@@ -52,7 +52,7 @@ gem 'telegram-bot-ruby'
 gem 'twitter'
 gem 'vkontakte_api', '~> 1.4'
 gem 'uglifier', '>= 1.3.0'
-gem 'websocket-extensions', '0.1.5'
+gem 'websocket-extensions', '0.3.0'
 
 group :development, :test do
   gem 'byebug', platforms: %i[mri mingw x64_mingw]
